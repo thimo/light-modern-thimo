@@ -3,7 +3,7 @@
   "type": "light",
   "colors": {
     "actionBar.toggledBackground": "#dddddd",
-    "activityBar.activeBorder": "#005fb8",
+    "activityBar.activeBorder": "#b800a9",
     "activityBar.background": "#f8f8f8",
     "activityBar.border": "#e5e5e5",
     "activityBar.foreground": "#1f1f1f",

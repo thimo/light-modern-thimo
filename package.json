@@ -1,29 +1,39 @@
 {
-  "name": "light-modern-thimo",
-  "displayName": "Light Modern Thimo",
-  "description": "Thimo's variation on the default Light Modern theme",
-  "version": "0.0.1",
-  "publisher": "thimo",
-  "author": {
-    "name": "Thimo Jansen"
-  },
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/thimo/light-modern-thimo"
-  },
-  "engines": {
-    "vscode": "^1.86.0"
-  },
-  "categories": [
-    "Themes"
-  ],
-  "contributes": {
-    "themes": [
-      {
-        "label": "Light Modern Thimo",
-        "uiTheme": "vs",
-        "path": "./themes/Light Modern Thimo-color-theme.json"
-      }
-    ]
-  }
+	"name": "light-modern-thimo",
+	"displayName": "Light Modern Thimo",
+	"description": "Thimo's variation on the default Light Modern theme",
+	"version": "0.0.2",
+	"publisher": "thimo",
+	"author": {
+		"name": "Thimo Jansen"
+	},
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/thimo/light-modern-thimo"
+	},
+	"engines": {
+		"vscode": "^1.86.0"
+	},
+	"categories": [
+		"Themes"
+	],
+	"contributes": {
+		"themes": [
+			{
+				"label": "Light Modern Thimo",
+				"uiTheme": "vs",
+				"path": "./themes/Light Modern Thimo-color-theme.json"
+			}
+		]
+	},
+	"__metadata": {
+		"id": "fe1eb169-4511-467d-b948-63fca8eab4f2",
+		"publisherId": "5aad844e-54d7-4afe-90a4-bdc13393fb19",
+		"publisherDisplayName": "Thimo Jansen",
+		"targetPlatform": "undefined",
+		"updated": false,
+		"isPreReleaseVersion": false,
+		"hasPreReleaseVersion": false,
+		"installedTimestamp": 1708445419057
+	}
 }
